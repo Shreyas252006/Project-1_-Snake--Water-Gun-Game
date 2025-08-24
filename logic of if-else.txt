@@ -1,0 +1,42 @@
+
+
+Comp = Snake (1)
+    if(computer==1 and you==0):         1
+        print("You Win!")
+    elif(computer==1 and you==-1):      2
+        print("You Lose.")
+    
+    # Comp = Water (-1)
+    if(computer==-1 and you==1):       -2
+        print("You Win!")
+    elif(computer==-1 and you==0):      -1
+        print("You Lose.")
+    
+    
+    # Comp = Gun (0)
+    elif(computer==0 and you==-1):      1
+        print("You Win!")
+    elif(computer==0 and you==1):       -1
+        print("You Lose.")
+
+    else:
+        print("Something went wrong!")
+
+        
+computer - you == 2, -1     : You Lose
+computer - you == -2, 1     : You Win
+
+        
+'''
+
+# Win = -2,1
+# Lose = 2, -1
+
+if((computer-you)==2 or (computer-you)==-1 ):
+    print("You are Defeated")
+else: 
+    print("You Won !")
+
+
+
+# The Game is based on the given logic
